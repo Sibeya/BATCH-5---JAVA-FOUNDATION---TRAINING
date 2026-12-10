@@ -1,0 +1,17 @@
+PSEUDOCODE:
+Function Insert_sort(A)
+	For i=1 to n-1
+	key=A[i]
+	j=i-1
+	WHILE j>=0 AND A[i]>key
+		A[j+1]=A[j]
+		j=j-1
+		A[j+1]=key
+RETURN A
+
+DRY RUN:
+TASK: 42,17,35,8,26
+17 -> 17,42,35,8,26
+35 -> 17,35,42,8,26
+8 -> 8,17,35,42,26
+26 -> 8,17,26,35,42

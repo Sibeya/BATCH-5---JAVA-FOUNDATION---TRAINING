@@ -1,0 +1,23 @@
+PSEUDOCODE:
+Function double ended queue(a)
+	deque=empty list
+Function insert_front(item)
+	INSERT item at beginning of deque
+FUNCTION insert_rear(item)
+	ADD item at end of deque
+Function delete_front()
+	IF deque is empty
+		PRINT "Empty"
+	ELSE
+		REMOVE first element
+Function delete_rear()
+	IF deque is empty
+		PRINT "Empty"
+	ELSE
+		REMOVE last element
+DRY RUN:
+IN - [20]
+IN - [20,30]
+IN - [20,30,50]
+IN - [10,20,30,50]
+DEL - [20,30,50]

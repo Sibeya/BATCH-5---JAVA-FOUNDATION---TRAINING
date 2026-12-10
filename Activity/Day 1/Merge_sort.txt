@@ -1,0 +1,18 @@
+PSEUDOCODE:
+Function MERGE(LEFT,RIGHT)
+  Create EMPTY result
+WHILE LEFT and RIGHT are not empty
+  IF LEFT [0]<=RIGHT[0]
+    ADD LEFT[0] to result
+    REMOVE LEFT[0]
+  ELSE
+    Add RIGHT[0] to result
+    Remove RIGHT[0]
+RETURN result
+
+DRY RUN:
+42,17,35,8,26
+Divide and merge the input data:
+42,17->17,42
+35,8,26->8,26,35
+17,42,8,26,35->8,17,26,35,42
