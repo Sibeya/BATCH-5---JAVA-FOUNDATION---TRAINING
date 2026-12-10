@@ -37,10 +37,10 @@ END FUNCTION
 
 Dry Run:
 Course	    Color	Action
-Basics	    GREY	Start
-OOP	    GREY	Visit
-Web	    GREY	Visit
-Capstone	GREY	Visit
-DS	    GREY	Visit
-Algo	    GREY	Visit
-Capstone	GREY	Found
+Basics	   GREY	     Start
+OOP	       GREY	     Visit
+Web	       GREY	     Visit
+Capstone   GREY	     Visit
+DS	       GREY	     Visit
+Algo	   GREY	     Visit
+Capstone   GREY	     Found
