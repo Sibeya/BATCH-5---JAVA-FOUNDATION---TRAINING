@@ -33,29 +33,29 @@ FUNCTION starting_courses()
 END FUNCTION
 
 
-Dry run 
-
-Adjacency List
+Dry run:
+Adjacency List:
 Course		Connected Courses
-Basics			OOP, DS
+Basics		OOP, DS
 OOP			 Web
 DS			 Web
 Web			 Capstone
 DB			 Capstone
-Capstone		Empty
+Capstone	Empty
 
 
  In-degree
 Course	       Incoming Connections	In-degree
-Basics	        None	                   0
-OOP		Basics			   1
-DS		Basics			   1
-Web		OOP, DS			   2
-DB		None		           0
-Capstone	Web, DB			   2
+Basics	        None	                0
+OOP		        Basics			        1
+DS		        Basics			        1
+Web		        OOP, DS			        2
+DB		        None		            0
+Capstone	    Web, DB			        2
 
 
 Starting Courses
-Condition: In-degree = 0
-- Basics = 0
-- DB = 0
+Condition:
+In-degree = 0
+Basics = 0
+DB = 0
