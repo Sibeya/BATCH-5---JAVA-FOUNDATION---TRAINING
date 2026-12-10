@@ -41,23 +41,20 @@ FUNCTION is_valid(order)
 END FUNCTION
 
 
-Dry run
-
-BFS
-
+Dry run:
+BFS:
 Step	Queue	                    Removed	        Result
-1	    Basics, DB	                Basics	        Basics
+1	    Basics, DB	                Basics	    Basics
 2	    DB, OOP, DS	                DB	        Basics,DB
-3	    OOP, DS	                OOP	        Basics, DB, OOP
+3	    OOP, DS	                    OOP	        Basics, DB, OOP
 4	    DS	                        DS	        Basics, DB, OOP, DS
-5	    Algo, Web	                Algo	        Basics, DB, OOP, DS, Algo
+5	    Algo, Web	                Algo	    Basics, DB, OOP, DS, Algo
 6	    Web	                        Web	        Basics, DB, OOP, DS, Algo, Web
 7	    Capstone	                Capstone	Basics, DB, OOP, DS, Algo, Web, Capstone
 
-DFS 
-
+DFS:
 Step	Visited Course	    Result
-1	    Basics	        OOP
+1	    Basics	            OOP
 2	    OOP	                Web
 3	    Web	                Capstone
 4	    Capstone	        Return
