@@ -1,5 +1,5 @@
 Pseudocode:
-Function doublended Queue(a)
+Function doubleended Queue(a)
   dequeue=empty
 Function insert_front(item)
   INSERT item at beginning of dequeue
